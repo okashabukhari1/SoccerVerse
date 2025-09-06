@@ -1,0 +1,59 @@
+{
+    "league": "Women’s 1st Div. League",
+    "standings": [
+        {
+            "pos": 1,
+            "team": "Al Hilal",
+            "p": 10,
+            "w": 8,
+            "d": 1,
+            "l": 1,
+            "pts": 25
+        },
+        {
+            "pos": 2,
+            "team": "Al Nassr",
+            "p": 10,
+            "w": 7,
+            "d": 2,
+            "l": 1,
+            "pts": 23
+        },
+        {
+            "pos": 3,
+            "team": "Al Ittihad",
+            "p": 10,
+            "w": 6,
+            "d": 3,
+            "l": 1,
+            "pts": 21
+        },
+        {
+            "pos": 4,
+            "team": "Al Shabab",
+            "p": 10,
+            "w": 6,
+            "d": 2,
+            "l": 2,
+            "pts": 20
+        },
+        {
+            "pos": 5,
+            "team": "Al Fateh",
+            "p": 10,
+            "w": 5,
+            "d": 2,
+            "l": 3,
+            "pts": 17
+        },
+        {
+            "pos": 6,
+            "team": "Al Taawoun",
+            "p": 10,
+            "w": 4,
+            "d": 3,
+            "l": 3,
+            "pts": 15
+        }
+    ]
+}

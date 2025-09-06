@@ -1,0 +1,38 @@
+[
+    {
+        "id": 1,
+        "name": "FIFA World Cup 2026",
+        "logo": "/images/FIFA_World_Cup_2026.jpg",
+        "description": "Upcoming Men's FIFA World Cup hosted in USA, Canada & Mexico."
+    },
+    {
+        "id": 2,
+        "name": "UEFA Euro 2028",
+        "logo": "/images/UEFA_Euro_2028.jpg",
+        "description": "European Championship hosted by UK and Ireland in 2028."
+    },
+    {
+        "id": 3,
+        "name": "Copa América 2025",
+        "logo": "/images/Copa_América_2025.png",
+        "description": "South America's premier international tournament."
+    },
+    {
+        "id": 4,
+        "name": "AFC Asian Cup 2027",
+        "logo": "/images/AFC_Asian_Cup_2027.png",
+        "description": "Top national teams in Asia compete for continental glory."
+    },
+    {
+        "id": 5,
+        "name": "UEFA Champions League Final 2025",
+        "logo": "/images/UEFA_Champions_League_Final_2025.png",
+        "description": "The final match of Europe’s top club competition."
+    },
+    {
+        "id": 6,
+        "name": "CONCACAF Gold Cup 2025",
+        "logo": "/images/CONCACAF_Gold_Cup_2025.jpg",
+        "description": "Championship for North & Central America and Caribbean."
+    }
+]

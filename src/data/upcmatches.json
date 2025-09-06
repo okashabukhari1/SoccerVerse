@@ -1,0 +1,47 @@
+[
+  {
+    "id": 1,
+    "league": "AFC U23 Qualifiers",
+    "homeTeam": {
+      "name": "Lions FC",
+      "logo": "/images/Lions_FC.jpg"
+    },
+    "awayTeam": {
+      "name": "Kings United",
+      "logo": "/images/Kings_United.jpg"
+    },
+    "date": "2025-09-10",
+    "stadium": "Metro Arena",
+    "status": "upcoming"
+  },
+  {
+    "id": 2,
+    "league": "Premier League",
+    "homeTeam": {
+      "name": "Falcons",
+      "logo": "/images/Falcons.jpg"
+    },
+    "awayTeam": {
+      "name": "Panthers",
+      "logo": "/images/Panthers.jpg"
+    },
+    "date": "2025-09-12",
+    "stadium": "National Stadium",
+    "status": "upcoming"
+  },
+  {
+    "id": 3,
+    "league": "Champions League",
+    "homeTeam": {
+      "name": "Eagles",
+      "logo": "/images/Eagles.jpg"
+    },
+    "awayTeam": {
+      "name": "Tigers",
+      "logo": "/images/Tigers.jpg"
+    },
+    "date": "2025-09-15",
+    "stadium": "Royal Arena",
+    "status": "upcoming"
+  }
+]

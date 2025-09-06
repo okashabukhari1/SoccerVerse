@@ -1,0 +1,15 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom background wave */
+.clip-path-wave {
+  clip-path: polygon(0 60%, 100% 30%, 100% 100%, 0 100%);
+}
+
+
+body { @apply bg-brand text-cream-100 font-body; }
+
+
+.card-sv { @apply bg-white/5 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-white/10; }
+.btn-accent { @apply bg-earth-500 text-brand font-semibold py-3 px-6 rounded-full shadow-md hover:brightness-95 transition; }
